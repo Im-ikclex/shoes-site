@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    body{
+    height: 100vh;
+    background: linear-gradient( to bottom left, orange, blue);
+    display: flex;
+    
+}
+header{
+    background-color: rgb(220, 217, 217);
+    padding: 20px;
+    position: relative;
+    box-shadow: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 6em;
+    width: auto;
+    border-radius: 8px;
+   text-decoration: none;
+}
+main{
+    background-color: white;
+    display: flex;
+    
+    box-shadow: 2px 2px 20px 15px rgb(0, 0, .1);
+    align-items: center;
+    display: flex;
+    gap: 3em;
+    padding-left: 3em;
+    padding-top: 1em;
+}
+.logo{
+    font-weight: bold;
+    font-size: 20px;
+    gap: 3em;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    align-items: center;
+    margin-left: -27em;
+    justify-content: space-between;
+       width: 80%;
+}
+nav ul{
+    justify-content: space-between;
+    display: flex;
+    grid: 2em;
+}
+.navlinks{
+    display: flex;
+    text-decoration: none;
+    gap: 2em;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    
+}
+.main-pic img{
+    height: 60vh;
+    width: 60vh;
+    border-radius: 8px;
+
+}
+.btn1{
+    background: black;
+    font-weight: 2em;
+    border-radius: 5px;
+    color: white;
+    padding-left: 2px;
+}
+.btn2{
+    width: 3em;
+    height: 3em;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    background-color: rgb(206, 226, 244);
+}
+.btn3{
+    width: 3em;
+    height: 3em;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    background-color: rgb(206, 226, 244);
+}
+.btn4{
+    width: 3em;
+    height: 3em;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    background-color: rgb(206, 226, 244);
+}
+.btn5{
+    background: orange;
+    width: 13em;
+    height: 3.5em;
+    align-items: center;
+    border-radius: 7px;
+}
+.image-row img{
+    height: auto;
+    width: 80px;
+    justify-content: space-between;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+.image-row{
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    justify-content: center;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+
+
+.icons img{
+    width: 5em;
+    height: auto;
+}
+
+a{
+    text-decoration: none;
+    color: gray;
+    justify-content: space-between;
+    margin-left: 1.5em;
+}
+h3{
+    color: orange;
+}
